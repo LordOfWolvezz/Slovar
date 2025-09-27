@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Словарь молодежного сленга и региональных выражений России</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Словарь молодежного сленга</h1>
+            <p class="subtitle">и региональных выражений России</p>
+        </div>
+    </header>
+    
+    <div class="container">
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Найти слово или выражение...">
+        </div>
+        
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">Все</button>
+            <button class="filter-btn" data-filter="general">Общий сленг</button>
+            <button class="filter-btn" data-filter="moscow">Москва</button>
+            <button class="filter-btn" data-filter="peter">Санкт-Петербург</button>
+            <button class="filter-btn" data-filter="ural">Урал</button>
+            <button class="filter-btn" data-filter="siberia">Сибирь</button>
+        </div>
+        
+        <div class="dictionary" id="dictionary">
+            <div class="term-card" data-region="general">
+                <div class="term">Кринж</div>
+                <div class="meaning">Чувство стыда или неловкости за действия другого человека</div>
+                <div class="example">Этот танец был просто кринж.</div>
+                <div class="region">Общий сленг</div>
+            </div>
+            
+            <div class="term-card" data-region="general">
+                <div class="term">Хайп</div>
+                <div class="meaning">Шумиха, ажиотаж вокруг чего-либо</div>
+                <div class="example">Вокруг нового айфона всегда много хайпа.</div>
+                <div class="region">Общий сленг</div>
+            </div>
+            
+            <div class="term-card" data-region="general">
+                <div class="term">Рофл</div>
+                <div class="meaning">Сильный смех, от английского ROFL (rolling on the floor laughing)</div>
+                <div class="example">Я просто рофлил с этой ситуации.</div>
+                <div class="region">Общий сленг</div>
+            </div>
+            
+            <div class="term-card" data-region="general">
+                <div class="term">Чекни</div>
+                <div class="meaning">Посмотри, проверь</div>
+                <div class="example">Чекни этот новый трек, он огонь!</div>
+                <div class="region">Общий сленг</div>
+            </div>
+            
+            <div class="term-card" data-region="general">
+                <div class="term">Краш</div>
+                <div class="meaning">Человек, который нравится, объект симпатии</div>
+                <div class="example">Он мой краш с первого класса.</div>
+                <div class="region">Общий сленг</div>
+            </div>
+            
+            <div class="term-card" data-region="moscow">
+                <div class="term">Шпора</div>
+                <div class="meaning">Шпаргалка</div>
+                <div class="example">На экзамене пригодилась шпора по физике.</div>
+                <div class="region">Общий сленг</div>
+            </div>
+            
+            <div class="term-card" data-region="peter">
+                <div class="term">Гринуха</div>
+                <div class="meaning">Зелень, травка (в кулинарном контексте)</div>
+                <div class="example">Добавь гринухи в салат, будет вкуснее.</div>
+                <div class="region">Санкт-Петербург</div>
+            </div>
+            
+            <div class="term-card" data-region="general">
+                <div class="term">Курсач</div>
+                <div class="meaning">Курсовая работа</div>
+                <div class="example">Весь вечер сидел за курсачом.</div>
+                <div class="region">Общий сленг</div>
+            </div>
+            
+            <div class="term-card" data-region="peter">
+                <div class="term">Поребрик</div>
+                <div class="meaning">Бордюр, край тротуара</div>
+                <div class="example">Не споткнись о поребрик.</div>
+                <div class="region">Санкт-Петербург</div>
+            </div>
+            
+            <div class="term-card" data-region="siberia">
+                <div class="term">Булка</div>
+                <div class="meaning">Бездельник, лентяй</div>
+                <div class="example">Не будь булкой, помой посуду.</div>
+                <div class="region">Сибирь</div>
+            </div>
+            
+            <div class="term-card" data-region="ural">
+                <div class="term">Шарага</div>
+                <div class="meaning">Учебное заведение, обычно техническое</div>
+                <div class="example">После уроков иду в шарагу на дополнительные занятия.</div>
+                <div class="region">Общий сленг</div>
+            </div>
+            
+            <div class="term-card" data-region="general">
+                <div class="term">Параллельно</div>
+                <div class="meaning">Безразлично, всё равно</div>
+                <div class="example">Мне параллельно, что они там думают.</div>
+                <div class="region">Общий сленг</div>
+            </div>
+            
+            <div class="term-card" data-region="general">
+                <div class="term">Чилить</div>
+                <div class="meaning">Расслабляться, отдыхать, бездельничать</div>
+                <div class="example">Весь день чилил на диване.</div>
+                <div class="region">Общий сленг</div>
+            </div>
+            
+            <div class="term-card" data-region="general">
+                <div class="term">Байтить</div>
+                <div class="meaning">Провоцировать, подначивать, троллить</div>
+                <div class="example">Не байти меня, я и так зол.</div>
+                <div class="region">Общий сленг</div>
+            </div>
+            
+            
+            <div class="term-card" data-region="general">
+                <div class="term">Го</div>
+                <div class="meaning">Пойдем, давай (от английского go)</div>
+                <div class="example">Го в кино, новый фильм вышел.</div>
+                <div class="region">Общий сленг</div>
+            </div>
+            
+            <div class="term-card" data-region="general">
+                <div class="term">Сори</div>
+                <div class="meaning">Извини (от английского sorry)</div>
+                <div class="example">Сори, что опоздал.</div>
+                <div class="region">Общий сленг</div>
+            </div>
+            
+            <div class="term-card" data-region="general">
+                <div class="term">Зашквар</div>
+                <div class="meaning">Что-то немодное, стыдное, вышедшее из моды</div>
+                <div class="example">Эти джинсы уже полный зашквар.</div>
+                <div class="region">Общий сленг</div>
+            </div>
+
+            
+            <div class="term-card" data-region="moscow">
+                <div class="term">Тусоваться</div>
+                <div class="meaning">Проводить время в компании, отдыхать</div>
+                <div class="example">Мы тусуемся каждые выходные в парке.</div>
+                <div class="region">Общий сленг</div>
+            </div>
+            
+            <div class="term-card" data-region="peter">
+                <div class="term">Шконка</div>
+                <div class="meaning">Кровать, спальное место</div>
+                <div class="example">Устал, пойду на шконку.</div>
+                <div class="region">Общий сленг</div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>© 2025 Словарь современного молодежного сленга и региональных выражений России</p>
+            <p>По всем вопросам: gafurovemil5@gmail.com</p>
+        </div>
+    </footer>
+
+    <script>
+        // Функция для фильтрации и поиска  
+        function filterDictionary() {
+            const searchTerm = document.getElementById('searchInput').value.toLowerCase();
+            const activeFilter = document.querySelector('.filter-btn.active').dataset.filter;
+            const cards = document.querySelectorAll('.term-card');
+            
+            cards.forEach(card => {
+                const term = card.querySelector('.term').textContent.toLowerCase();
+                const meaning = card.querySelector('.meaning').textContent.toLowerCase();
+                const region = card.dataset.region;
+                
+                // Проверяем соответствие фильтру
+                const matchesFilter = activeFilter === 'all' || region === activeFilter;
+                
+                // Проверяем соответствие поисковому запросу
+                const matchesSearch = searchTerm === '' || 
+                                    term.includes(searchTerm) || 
+                                    meaning.includes(searchTerm);
+                
+                // Показываем или скрываем карточку
+                if (matchesFilter && matchesSearch) {                                                                                                                   
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+        
+        // Поиск и фильтрация
+        document.getElementById('searchInput').addEventListener('input', filterDictionary);
+        
+        // Обработчики для кнопок фильтра
+        document.querySelectorAll('.filter-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+                this.classList.add('active');
+                filterDictionary();
+            });
+        });
+    </script>
+</body>
+</html>
